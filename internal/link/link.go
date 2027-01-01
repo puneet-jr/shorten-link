@@ -10,9 +10,9 @@ const (
 )
 
 type Link struct {
-	ID             int64
-	Code           string
-	DestinationURL string
+	ID             int64  `json:"id"`
+	Code           string `json:"string"`
+	DestinationURL string `json:"string"`
 	ExpiresAt      *time.Time // nil means the link never expires
 	CreatedAt      time.Time
 	UpdatedAt      time.Time
